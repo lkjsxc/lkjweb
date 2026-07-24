@@ -1,0 +1,58 @@
+def/
+name/
+http-ok
+/name
+fn/
+sig/
+Str
+->
+Str
+/sig
+params/
+body
+Str
+/params
+str-append/
+str-append/
+str-append/
+str/
+HTTP/1.1 200 OK
+Content-Length: 
+/str
+str-from-i64/
+str-len/
+body
+/str-len
+/str-from-i64
+/str-append
+str/
+
+Connection: close
+
+
+/str
+/str-append
+body
+/str-append
+/fn
+/def
+def/
+name/
+http-not-found
+/name
+fn/
+sig/
+->
+Str
+/sig
+params/
+/params
+str/
+HTTP/1.1 404 Not Found
+Content-Length: 10
+Connection: close
+
+not found
+/str
+/fn
+/def

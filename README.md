@@ -9,11 +9,11 @@ application server written in Rust.
 
 ## Status
 
-The repository starts as the application-driven HTTP extraction for the
-Candidate A experiment in [`lkjsxcdotcom`](https://github.com/lkjsxc/lkjsxcdotcom).
-No release exists yet. The initial contract is in
-[`docs/v0.1.md`](docs/v0.1.md); implementation and an exact runtime pin follow
-only after the real runtime capability probe.
+The repository is the application-driven HTTP extraction for the Candidate A
+experiment in [`lkjsxcdotcom`](https://github.com/lkjsxc/lkjsxcdotcom). It pins
+`lkjscript` as a submodule and includes a real one-request root-GET socket
+example. No release exists yet; the complete V0.1 contract remains in progress.
+See [`docs/current-state.md`](docs/current-state.md) for exact limitations.
 
 ## Principles
 
@@ -30,4 +30,5 @@ cookies, escaping, and a sequential server worker. It will not own users,
 authentication, sessions, CSRF, SQLite schemas, Markdown, templates, migration,
 or production proxy configuration.
 
-See [`docs/README.md`](docs/README.md) and [`AGENTS.md`](AGENTS.md).
+Run `meta/scripts/verify.sh` after initializing submodules. See
+[`docs/README.md`](docs/README.md) and [`AGENTS.md`](AGENTS.md).

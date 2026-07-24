@@ -1,0 +1,3 @@
+[submodule "deps/lkjscript"]
+	path = deps/lkjscript
+	url = https://github.com/lkjsxc/lkjscript.git
