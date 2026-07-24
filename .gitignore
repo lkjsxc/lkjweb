@@ -1,0 +1,6 @@
+# Build and verification outputs
+/build/
+/target/
+.tmp/
+*.sqlite
+*.sqlite-*
